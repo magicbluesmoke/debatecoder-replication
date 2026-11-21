@@ -1,0 +1,164 @@
+{"task_id": "HumanEval/0", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/1", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/2", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/3", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/4", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/5", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/6", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/7", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/8", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/9", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/10", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/11", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/12", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/13", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/14", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/15", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/16", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/17", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/18", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/19", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/20", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/21", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/22", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/23", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/24", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/25", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/26", "arm": "direct", "passed_plus": false, "passed_base": false, "repair_rounds": 0, "final_log_plus": "FAILED on plus input 0: input=[[1, 1, 2, 2, 3, 3, 4, 4]] expected=[] got=[1, 2, 3, 4]"}
+{"task_id": "HumanEval/27", "arm": "direct", "passed_plus": false, "passed_base": false, "repair_rounds": 0, "final_log_plus": "                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      ^\nSyntaxError: too many nested parentheses"}
+{"task_id": "HumanEval/28", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/29", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/30", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/31", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/32", "arm": "direct", "passed_plus": true, "passed_base": false, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/33", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/34", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/35", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/36", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/37", "arm": "direct", "passed_plus": false, "passed_base": false, "repair_rounds": 0, "final_log_plus": "FAILED on plus input 0: input=[[2, 6, 4, 8, 10]] expected=[2, 6, 4, 8, 10] got=[2, 4, 10, 8, 10]"}
+{"task_id": "HumanEval/38", "arm": "direct", "passed_plus": false, "passed_base": false, "repair_rounds": 0, "final_log_plus": "FAILED on plus input 0: input=['abcdefghijk'] expected='cabfdeighjk' got='abcdefghijk'"}
+{"task_id": "HumanEval/39", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/40", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/41", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/42", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/43", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/44", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/45", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/46", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/47", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/48", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/49", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/50", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/51", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/52", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/53", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/54", "arm": "direct", "passed_plus": false, "passed_base": false, "repair_rounds": 0, "final_log_plus": "FAILED on plus input 1: input=['aaabbbccc', 'abbabcbc'] expected=True got=False"}
+{"task_id": "HumanEval/55", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/56", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/57", "arm": "direct", "passed_plus": false, "passed_base": true, "repair_rounds": 0, "final_log_plus": "FAILED on plus input 12: input=[[1, 1, 1, 2, 2, 1, 1]] expected=False got=True"}
+{"task_id": "HumanEval/58", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/59", "arm": "direct", "passed_plus": false, "passed_base": false, "repair_rounds": 0, "final_log_plus": "FAILED on plus input 3: input=[873] expected=97 got=3"}
+{"task_id": "HumanEval/60", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/61", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/62", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/63", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/64", "arm": "direct", "passed_plus": false, "passed_base": true, "repair_rounds": 0, "final_log_plus": "FAILED on plus input 195: input=[''] -> raised IndexError: string index out of range"}
+{"task_id": "HumanEval/65", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/66", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/67", "arm": "direct", "passed_plus": false, "passed_base": false, "repair_rounds": 0, "final_log_plus": "FAILED on plus input 0: input=['10 apples and 20 oranges', 50] -> raised ValueError: invalid literal for int() with base 10: 'apples'"}
+{"task_id": "HumanEval/68", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/69", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/70", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/71", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/72", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/73", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/74", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/75", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/76", "arm": "direct", "passed_plus": false, "passed_base": true, "repair_rounds": 0, "final_log_plus": "FAILED on plus input 138: input=[0, 0] expected=True got=False"}
+{"task_id": "HumanEval/77", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/78", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/79", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/80", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/81", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/82", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/83", "arm": "direct", "passed_plus": true, "passed_base": false, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/84", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/85", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/86", "arm": "direct", "passed_plus": false, "passed_base": true, "repair_rounds": 0, "final_log_plus": "FAILED on plus input 34: input=['passs \\t\\n\\x0c\\r\\x0bA B C   D E F     G H I      ythonord'] expected='apsss \\t\\n\\x0b\\x0c\\rA B C   D E F     G H I      dhnoorty' got='apsss A B C D E F G H I dhnoorty'"}
+{"task_id": "HumanEval/87", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/88", "arm": "direct", "passed_plus": false, "passed_base": false, "repair_rounds": 0, "final_log_plus": "FAILED on plus input 2: input=[[0, 1, 11, 0, 0, 0]] expected=[11, 1, 0, 0, 0, 0] got=[0, 0, 0, 0, 1, 11]"}
+{"task_id": "HumanEval/89", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/90", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/91", "arm": "direct", "passed_plus": false, "passed_base": false, "repair_rounds": 0, "final_log_plus": "FAILED on plus input 2: input=['The movie we saw last night was really good, but I think I would have enjoyed it more if I had some popicorn. Do you like popcorn?'] expected=0 got=3"}
+{"task_id": "HumanEval/92", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/93", "arm": "direct", "passed_plus": false, "passed_base": false, "repair_rounds": 0, "final_log_plus": "FAILED on plus input 0: input=['abcdefghijklmnopqrstuvwxyz'] expected='CBCDGFGHKJKLMNQPQRSTWVWXYZ' got='cBCDgFGHkJKLMNqPQRSTwVWXYZ'"}
+{"task_id": "HumanEval/94", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/95", "arm": "direct", "passed_plus": false, "passed_base": true, "repair_rounds": 0, "final_log_plus": "FAILED on plus input 2: input=[{'1': 'apple', '2': 'banana', '3': 'cherry'}] expected=False got=True"}
+{"task_id": "HumanEval/96", "arm": "direct", "passed_plus": false, "passed_base": false, "repair_rounds": 0, "final_log_plus": "TIMEOUT: execution exceeded 30s (infinite loop or bad complexity)"}
+{"task_id": "HumanEval/97", "arm": "direct", "passed_plus": false, "passed_base": true, "repair_rounds": 0, "final_log_plus": "FAILED on plus input 0: input=[-6, -9] expected=54 got=4"}
+{"task_id": "HumanEval/98", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/99", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/100", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/101", "arm": "direct", "passed_plus": false, "passed_base": true, "repair_rounds": 0, "final_log_plus": "FAILED on plus input 20: input=['The,quick,brown,fox,jumps,over,the,lazy,dog.'] expected=['The', 'quick', 'brown', 'fox', 'jumps', 'over', 'the', 'lazy', 'dog.'] got=['The', 'quick', 'brown', 'fox', 'jumps', 'over', 'the', 'lazy', 'dog']"}
+{"task_id": "HumanEval/102", "arm": "direct", "passed_plus": false, "passed_base": false, "repair_rounds": 0, "final_log_plus": "FAILED on plus input 0: input=[20, 30] expected=30 got=20"}
+{"task_id": "HumanEval/103", "arm": "direct", "passed_plus": false, "passed_base": false, "repair_rounds": 0, "final_log_plus": "FAILED on plus input 0: input=[1, 1] expected='0b1' got='1'"}
+{"task_id": "HumanEval/104", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/105", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/106", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/107", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/108", "arm": "direct", "passed_plus": false, "passed_base": false, "repair_rounds": 0, "final_log_plus": "FAILED on plus input 1: input=[[123, 456, 789, -987, -654, -321]] expected=5 got=3"}
+{"task_id": "HumanEval/109", "arm": "direct", "passed_plus": false, "passed_base": false, "repair_rounds": 0, "final_log_plus": "FAILED on plus input 4: input=[[5, 6, 8, 1, 2, 4]] expected=True got=False"}
+{"task_id": "HumanEval/110", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/111", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/112", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/113", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/114", "arm": "direct", "passed_plus": false, "passed_base": false, "repair_rounds": 0, "final_log_plus": "FAILED on plus input 0: input=[[2, 4, -1, 3, 5, -4, 1, -2]] expected=-5 got=2"}
+{"task_id": "HumanEval/115", "arm": "direct", "passed_plus": false, "passed_base": false, "repair_rounds": 0, "final_log_plus": "FAILED on plus input 0: input=[[[1, 0, 0, 1], [0, 1, 1, 1], [0, 0, 0, 0], [1, 0, 1, 1]], 2] expected=5 got=4"}
+{"task_id": "HumanEval/116", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/117", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/118", "arm": "direct", "passed_plus": false, "passed_base": false, "repair_rounds": 0, "final_log_plus": "FAILED on plus input 2: input=['himute'] expected='u' got='i'"}
+{"task_id": "HumanEval/119", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/120", "arm": "direct", "passed_plus": false, "passed_base": false, "repair_rounds": 0, "final_log_plus": "FAILED on plus input 0: input=[[1, 2, 3, 4, 5], 3] expected=[3, 4, 5] got=[5, 4, 3]"}
+{"task_id": "HumanEval/121", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/122", "arm": "direct", "passed_plus": false, "passed_base": true, "repair_rounds": 0, "final_log_plus": "FAILED on plus input 36: input=[[-99, -99, -89, -77, -55, 900, -44, -33, -22, -11], 6] expected=-419 got=0"}
+{"task_id": "HumanEval/123", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/124", "arm": "direct", "passed_plus": false, "passed_base": false, "repair_rounds": 0, "final_log_plus": "FAILED on plus input 0: input=['12-31-1999'] expected=True got=False"}
+{"task_id": "HumanEval/125", "arm": "direct", "passed_plus": false, "passed_base": false, "repair_rounds": 0, "final_log_plus": "FAILED on plus input 6: input=['NDcwhK'] expected=1 got=2"}
+{"task_id": "HumanEval/126", "arm": "direct", "passed_plus": false, "passed_base": false, "repair_rounds": 0, "final_log_plus": "FAILED on plus input 2: input=[[1, 2, 2, 3, 4, 4, 5]] expected=True got=False"}
+{"task_id": "HumanEval/127", "arm": "direct", "passed_plus": false, "passed_base": false, "repair_rounds": 0, "final_log_plus": "FAILED on plus input 4: input=[[7, 13], [10, 23]] expected='YES' got='NO'"}
+{"task_id": "HumanEval/128", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/129", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/130", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/131", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/132", "arm": "direct", "passed_plus": false, "passed_base": false, "repair_rounds": 0, "final_log_plus": "FAILED on plus input 0: input=['[[]][]'] expected=True got=False"}
+{"task_id": "HumanEval/133", "arm": "direct", "passed_plus": false, "passed_base": false, "repair_rounds": 0, "final_log_plus": "FAILED on plus input 0: input=[[-3, 4, 5, 6, 7]] expected=135 got=130"}
+{"task_id": "HumanEval/134", "arm": "direct", "passed_plus": false, "passed_base": false, "repair_rounds": 0, "final_log_plus": "FAILED on plus input 0: input=['Pumpkin pi e'] expected=True got=False"}
+{"task_id": "HumanEval/135", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/136", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/137", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/138", "arm": "direct", "passed_plus": false, "passed_base": false, "repair_rounds": 0, "final_log_plus": "FAILED on plus input 10: input=[41] expected=False got=True"}
+{"task_id": "HumanEval/139", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/140", "arm": "direct", "passed_plus": false, "passed_base": true, "repair_rounds": 0, "final_log_plus": "FAILED on plus input 6: input=['Thish isThis is  a Hello r  World tsTesting     1  2   3 a  This is  a ssttesst'] expected='Thish_isThis_is__a_Hello_r__World_tsTesting-1__2-3_a__This_is__a_ssttesst' got='Thish_isThis_is__a_Hello_r__World_tsTesting-__1__2-3_a__This_is__a_ssttesst'"}
+{"task_id": "HumanEval/141", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/142", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/143", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/144", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/145", "arm": "direct", "passed_plus": false, "passed_base": false, "repair_rounds": 0, "final_log_plus": "FAILED on plus input 3: input=[[4444, -5, -12, 9, 15, 15]] expected=[-5, -12, 15, 15, 9, 4444] got=[-12, -5, 15, 15, 9, 4444]"}
+{"task_id": "HumanEval/146", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/147", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/148", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/149", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/150", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/151", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/152", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/153", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/154", "arm": "direct", "passed_plus": false, "passed_base": true, "repair_rounds": 0, "final_log_plus": "FAILED on plus input 17: input=['racanagramecar', ''] expected=True got=False"}
+{"task_id": "HumanEval/155", "arm": "direct", "passed_plus": false, "passed_base": false, "repair_rounds": 0, "final_log_plus": "FAILED on plus input 93: input=[0] expected=(1, 0) got=(0, 0)"}
+{"task_id": "HumanEval/156", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/157", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/158", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/159", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/160", "arm": "direct", "passed_plus": false, "passed_base": false, "repair_rounds": 0, "final_log_plus": "FAILED on plus input 0: input=[['+', '-', '*', '//'], [5, 2, 3, 4, 7]] -> raised IndexError: list index out of range"}
+{"task_id": "HumanEval/161", "arm": "direct", "passed_plus": true, "passed_base": true, "repair_rounds": 0, "final_log_plus": "all plus inputs passed"}
+{"task_id": "HumanEval/162", "arm": "direct", "passed_plus": false, "passed_base": false, "repair_rounds": 0, "final_log_plus": "FAILED on plus input 0: input=['5873hajsdklh'] expected='0dbb501bb9d84c751d2cf6394d9308c0' got=None"}
+{"task_id": "HumanEval/163", "arm": "direct", "passed_plus": false, "passed_base": false, "repair_rounds": 0, "final_log_plus": "FAILED on plus input 0: input=[6, 12] expected=[6, 8] got=[6, 8, 10, 12]"}
