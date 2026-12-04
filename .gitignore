@@ -1,4 +1,3 @@
 logs/
 data/*.jsonl.gz
-data/HumanEvalPlus.jsonl
 __pycache__/

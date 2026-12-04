@@ -16,7 +16,7 @@ import tempfile
 import time
 import urllib.request
 
-BASE = "/home/michael/projects/debatecoder-replication"
+BASE = os.path.dirname(os.path.abspath(__file__))
 ENDPOINT = os.environ.get("DC_ENDPOINT", "http://127.0.0.1:8082/v1/chat/completions")
 MODEL = os.environ.get("DC_MODEL", "aux-text")
 TIMEOUT_EXEC = 10
@@ -132,7 +132,9 @@ BWRAP = [
 
 def run_program(program):
     """Execute and return (passed, log). Sandboxed, no network, 10s."""
-    with tempfile.TemporaryDirectory(dir=os.path.join(BASE, "logs")) as td:
+    logs_dir = os.path.join(BASE, "logs")
+    os.makedirs(logs_dir, exist_ok=True)
+    with tempfile.TemporaryDirectory(dir=logs_dir) as td:
         path = os.path.join(td, "prog.py")
         with open(path, "w") as f:
             f.write(program)

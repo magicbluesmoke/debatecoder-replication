@@ -84,7 +84,15 @@ Not tested: 3-round debate, fusion, the 70.12% headline (no prompt text publishe
 
 ## Limitations
 
-- one model, greedy decoding, one run per task: no sampling variance estimate
+- one model, greedy decoding, one run per task for every arm reported here: no sampling variance estimate
+  (three temperature-0.7 repeats of `direct` exist in `results/e1-direct-aux-textt07s{1,2,3}.jsonl`:
+  71.3 / 72.6 / 70.1%, spread 2.4 points; greedy `direct` at 79.3% sits ~10 standard errors above that
+  mean, so greedy decoding is not a draw from the sampling distribution and these conclusions apply to
+  greedy only)
+- greedy decoding was not bit-reproducible on this server: 6 of 164 `direct` generations differ between
+  two runs with identical prompts, tokens and settings (llama.cpp batching), so the post-hoc regrade
+  (`results/regradeplus-*.jsonl`) lands within one or two tasks of the `e1plus-*` table. Grader verdicts
+  on identical code are deterministic; the code itself is not.
 - single benchmark family (164 problems); 43-34 failures bounds the resolution of the paired test
 - my reviewer/debugger prompts, not the paper's (unpublished) ones; absolute numbers are not comparable
 - the 4B model is far stronger than the paper's 1B, so repair headroom is smaller here than in the paper
@@ -95,4 +103,7 @@ Not tested: 3-round debate, fusion, the 70.12% headline (no prompt text publishe
 - `harness.py` prompt/arm/grader definitions, `run.py` resumable base runner, `e1plus_run.py` strict runner
 - `plus_grader.py` HumanEval+ differential grader, `selftest_plus.py` instrument self-test
 - `confidence.py` E2, `analyze.py` statistics (Wilson CI, exact McNemar, AUC)
+- `results/regradeplus-*.jsonl` are derived from `results/e1-*.jsonl` by `regrade_plus.py`; they differ
+  slightly from the `e1plus-*` table because greedy generation is not bit-reproducible on this server
+  (see Limitations)
 - `results/e1-*.jsonl`, `results/e1plus-*.jsonl`, `results/e2-confidence-*.jsonl` raw per-task records

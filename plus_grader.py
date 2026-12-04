@@ -97,7 +97,7 @@ _run()
 
 
 def load_plus():
-    path = os.path.join(BASE, "data", "HumanEvalPlus.jsonl")
+    path = os.path.join(BASE, "data", "heplus.jsonl")
     out = {}
     with open(path) as f:
         for line in f:
